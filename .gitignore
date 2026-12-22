@@ -1,0 +1,33 @@
+# Virtual environments
+.venv/
+.venv-check/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Testing and linting
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Database files
+*.sqlite3
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite3-journal
+*.db
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db

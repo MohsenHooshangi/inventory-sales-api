@@ -1,0 +1,18 @@
+[tool.pyright]
+include = ["."]
+exclude = [
+    ".venv",
+    ".venv-check",
+    "**/__pycache__",
+]
+typeCheckingMode = "basic"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+markers = [
+    "unit: isolated unit tests without a database",
+]
+
+[tool.ruff]
+line-length = 88
