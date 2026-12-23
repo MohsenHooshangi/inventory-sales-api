@@ -1,6 +1,6 @@
 # Inventory & Sales API
 
-A FastAPI and SQLite backend for a single shop. It tracks stock, customers and sales through 13 REST endpoints and exposes the same operations as MCP tools through FastMCP. Built as a university project and tested with Python 3.12.
+A FastAPI and SQLite backend for a single shop. It tracks stock, customers and sales through 13 REST endpoints and exposes the same operations as MCP tools through FastMCP.
 
 **160 pytest tests** · [Run the suite](#testing) · [Setup](#installation) · [Example requests](#example-requests) · [MCP server](#mcp-server)
 
